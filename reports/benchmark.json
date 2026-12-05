@@ -1,0 +1,92 @@
+{
+  "host": {
+    "python": "3.13.18",
+    "cpu": "x86_64"
+  },
+  "in_process_single_row": {
+    "n": 300,
+    "mean_ms": 7.181,
+    "p50_ms": 6.809,
+    "p95_ms": 9.694,
+    "p99_ms": 11.103,
+    "max_ms": 12.241
+  },
+  "preprocess_only": {
+    "n": 300,
+    "mean_ms": 6.058,
+    "p50_ms": 5.732,
+    "p95_ms": 8.859,
+    "p99_ms": 10.284,
+    "max_ms": 12.329
+  },
+  "lgbm_predict_only": {
+    "n": 300,
+    "mean_ms": 0.787,
+    "p50_ms": 0.763,
+    "p95_ms": 0.964,
+    "p99_ms": 1.224,
+    "max_ms": 1.741
+  },
+  "batch_throughput": [
+    {
+      "batch_size": 1,
+      "seconds": 0.00721,
+      "records_per_sec": 139
+    },
+    {
+      "batch_size": 100,
+      "seconds": 0.01197,
+      "records_per_sec": 8352
+    },
+    {
+      "batch_size": 1000,
+      "seconds": 0.05515,
+      "records_per_sec": 18131
+    },
+    {
+      "batch_size": 10000,
+      "seconds": 0.48794,
+      "records_per_sec": 20494
+    },
+    {
+      "batch_size": 56746,
+      "seconds": 2.66293,
+      "records_per_sec": 21310
+    }
+  ],
+  "http_sequential": {
+    "n": 2000,
+    "mean_ms": 10.009,
+    "p50_ms": 9.684,
+    "p95_ms": 12.518,
+    "p99_ms": 14.097,
+    "max_ms": 26.392
+  },
+  "http_concurrent": {
+    "n": 2000,
+    "mean_ms": 105.166,
+    "p50_ms": 103.257,
+    "p95_ms": 150.628,
+    "p99_ms": 182.755,
+    "max_ms": 319.813,
+    "concurrency": 8,
+    "requests_per_sec": 76.0
+  },
+  "http_reject_422": {
+    "n": 300,
+    "mean_ms": 1.369,
+    "p50_ms": 1.303,
+    "p95_ms": 1.883,
+    "p99_ms": 2.437,
+    "max_ms": 3.001
+  },
+  "server_stats": {
+    "status": "ok",
+    "primary_loaded": true,
+    "fallback_loaded": true,
+    "threshold": 0.9633117729506567,
+    "requests": 4050,
+    "fallbacks": 0,
+    "rejected": 300
+  }
+}

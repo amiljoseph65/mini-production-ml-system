@@ -1,0 +1,96 @@
+{
+  "val": {
+    "prior (dummy)": {
+      "pr_auc": 0.001,
+      "roc_auc": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "f1_macro": 0.4997,
+      "recall_at_p90": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 57,
+      "tn": 56688,
+      "cost_eur": 12231.09,
+      "fraud_amount_total_eur": 12231.09
+    },
+    "logreg baseline": {
+      "pr_auc": 0.7576,
+      "roc_auc": 0.972,
+      "precision": 0.9268,
+      "recall": 0.6667,
+      "f1": 0.7755,
+      "f1_macro": 0.8877,
+      "recall_at_p90": 0.6667,
+      "tp": 38,
+      "fp": 3,
+      "fn": 19,
+      "tn": 56685,
+      "cost_eur": 4556.86,
+      "fraud_amount_total_eur": 12231.09
+    },
+    "lightgbm": {
+      "pr_auc": 0.789,
+      "roc_auc": 0.9396,
+      "precision": 0.9167,
+      "recall": 0.7719,
+      "f1": 0.8381,
+      "f1_macro": 0.919,
+      "recall_at_p90": 0.7719,
+      "tp": 44,
+      "fp": 4,
+      "fn": 13,
+      "tn": 56684,
+      "cost_eur": 4014.14,
+      "fraud_amount_total_eur": 12231.09
+    }
+  },
+  "test": {
+    "prior (dummy)": {
+      "pr_auc": 0.0013,
+      "roc_auc": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "f1_macro": 0.4997,
+      "recall_at_p90": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 74,
+      "tn": 56672,
+      "cost_eur": 7727.67,
+      "fraud_amount_total_eur": 7727.67
+    },
+    "logreg baseline": {
+      "pr_auc": 0.7452,
+      "roc_auc": 0.9832,
+      "precision": 0.9608,
+      "recall": 0.6622,
+      "f1": 0.784,
+      "f1_macro": 0.8919,
+      "recall_at_p90": 0.6892,
+      "tp": 49,
+      "fp": 2,
+      "fn": 25,
+      "tn": 56670,
+      "cost_eur": 3074.97,
+      "fraud_amount_total_eur": 7727.67
+    },
+    "lightgbm": {
+      "pr_auc": 0.749,
+      "roc_auc": 0.911,
+      "precision": 0.8308,
+      "recall": 0.7297,
+      "f1": 0.777,
+      "f1_macro": 0.8884,
+      "recall_at_p90": 0.7162,
+      "tp": 54,
+      "fp": 11,
+      "fn": 20,
+      "tn": 56661,
+      "cost_eur": 2946.03,
+      "fraud_amount_total_eur": 7727.67
+    }
+  }
+}
